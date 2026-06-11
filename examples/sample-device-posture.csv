@@ -1,0 +1,10 @@
+device_id,platform,ownership,compliance_state,last_checkin_days,defender_risk,encryption,firewall,os_supported
+WIN-001,Windows,Corporate,Compliant,1,Low,true,true,true
+WIN-002,Windows,Corporate,NonCompliant,3,High,false,true,true
+MAC-001,macOS,Corporate,Compliant,2,Medium,true,true,true
+IOS-001,iOS,Personal,Compliant,10,Low,true,true,true
+AND-001,Android,Personal,NonCompliant,18,Medium,true,false,true
+WIN-003,Windows,Corporate,Compliant,45,High,true,true,false
+MAC-002,macOS,Corporate,NonCompliant,6,Low,true,false,true
+WIN-004,Windows,Corporate,Compliant,0,None,true,true,true
+
